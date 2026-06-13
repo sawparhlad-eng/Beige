@@ -24,7 +24,7 @@ export default function App() {
           <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
             <div className="relative aspect-[4/5] overflow-hidden bg-stone-100">
               <img 
-                src="/src/assets/images/beige_sculptural_exterior_1780827314757.png" 
+                src="/images/beige_sculptural_exterior_1780827314757.png" 
                 alt="Beige exterior"
                 className="w-full h-full object-cover transition-transform duration-1000 hover:scale-105"
                 referrerPolicy="no-referrer"
@@ -63,7 +63,7 @@ export default function App() {
             {[1, 2, 3, 4].map((i) => (
               <div key={i} className="min-w-[300px] md:min-w-[400px] aspect-[9/16] relative group overflow-hidden bg-stone-800">
                 <img 
-                  src={i % 2 === 0 ? '/src/assets/images/hero_interior_1780827112803.png' : '/src/assets/images/beige_sculptural_exterior_1780827314757.png'}
+                  src={i % 2 === 0 ? '/images/hero_interior_1780827112803.png' : '/images/beige_sculptural_exterior_1780827314757.png'}
                   className="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-opacity duration-700 group-hover:scale-105 transition-transform duration-[2s]"
                   alt="Visual Reel"
                 />

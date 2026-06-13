@@ -2,11 +2,11 @@ import { motion } from 'motion/react';
 
 export default function Gallery() {
   const images = [
-    { src: '/src/assets/images/brunch_dish_1780827127131.png', alt: 'Avocado & Burrata Tartine', span: 'col-span-2 row-span-2' },
-    { src: '/src/assets/images/specialty_coffee_1780827140946.png', alt: 'Pistachio Rose Latte', span: 'col-span-1 row-span-1' },
-    { src: '/src/assets/images/signature_tiramisu_beige_1780827334223.png', alt: 'Signature Tiramisu', span: 'col-span-1 row-span-1' },
-    { src: '/src/assets/images/truffle_pasta_beige_1780827348497.png', alt: 'Truffle Pasta', span: 'col-span-1 row-span-1' },
-    { src: '/src/assets/images/beige_sculptural_exterior_1780827314757.png', alt: 'Sculptural Exterior', span: 'col-span-1 row-span-1' },
+    { src: '/images/brunch_dish_1780827127131.png', alt: 'Avocado & Burrata Tartine', span: 'col-span-2 row-span-2' },
+    { src: '/images/specialty_coffee_1780827140946.png', alt: 'Pistachio Rose Latte', span: 'col-span-1 row-span-1' },
+    { src: '/images/signature_tiramisu_beige_1780827334223.png', alt: 'Signature Tiramisu', span: 'col-span-1 row-span-1' },
+    { src: '/images/truffle_pasta_beige_1780827348497.png', alt: 'Truffle Pasta', span: 'col-span-1 row-span-1' },
+    { src: '/images/beige_sculptural_exterior_1780827314757.png', alt: 'Sculptural Exterior', span: 'col-span-1 row-span-1' },
   ];
 
   return (

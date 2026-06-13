@@ -6,7 +6,7 @@ export default function Hero() {
     <section className="relative h-screen w-full overflow-hidden">
       <div className="absolute inset-0">
         <img 
-          src="/src/assets/images/hero_interior_1780827112803.png" 
+          src="/images/hero_interior_1780827112803.png" 
           alt="Beige Cafe Interior" 
           className="w-full h-full object-cover"
           referrerPolicy="no-referrer"
