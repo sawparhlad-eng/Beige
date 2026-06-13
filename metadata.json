@@ -1,0 +1,6 @@
+{
+  "name": "Beige Bangalore",
+  "description": "A minimalist, sophisticated bistro and cafe experience in the heart of Bangalore. Elegant dining, specialty coffee, and exquisite aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
